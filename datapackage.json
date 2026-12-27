@@ -1,0 +1,61 @@
+{
+  "$schema": "https://fdl.queria.io/schemas/dataset/v1.json",
+  "name": "holidays",
+  "fdl:id": "01a2b569-99f3-745e-97b7-9e39f5d6a287",
+  "language": "ja",
+  "title": {
+    "ja": "国民の祝日・休日",
+    "en": "National holidays of Japan"
+  },
+  "description": {
+    "ja": "内閣府が公開している、1955 年からの国民の祝日・休日の日付と名称",
+    "en": "Dates and names of the national holidays of Japan since 1955, from the Cabinet Office"
+  },
+  "licenses": [
+    {
+      "id": "PDL-1.0",
+      "title": "公共データ利用規約（第1.0版）",
+      "url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0"
+    }
+  ],
+  "spatial_coverage": [
+    "JP"
+  ],
+  "temporal_coverage": {
+    "start": "1955",
+    "end": null
+  },
+  "resources": [
+    {
+      "name": "holidays",
+      "path": [
+        "tables/holidays/eb34cafae05d6b825d9455081853ffa5a14a8801b6df65325a636c93f91876c6.parquet"
+      ],
+      "format": "parquet",
+      "mediatype": "application/vnd.apache.parquet",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "fdl:id": 1,
+            "fdl:type": "date"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "fdl:id": 2,
+            "fdl:type": "string"
+          }
+        ]
+      },
+      "fdl:lastColumnId": 2
+    }
+  ],
+  "fdl:publish": {
+    "default": {
+      "url": "https://queria-io.github.io/fdl-pages-example/",
+      "store": "../site"
+    }
+  }
+}

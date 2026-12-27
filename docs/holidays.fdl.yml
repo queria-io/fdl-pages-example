@@ -1,0 +1,9 @@
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: main.holidays
+title: { ja: 国民の祝日・休日, en: National holidays }
+columns:
+  - name: date
+    title: { ja: 日付, en: Date }
+  - name: name
+    title: { ja: 名称, en: Name }
+    description: { ja: 振替休日など、祝日法による休日は「休日」, en: "Days off that the holiday law adds, such as substitute holidays, are named 休日" }
