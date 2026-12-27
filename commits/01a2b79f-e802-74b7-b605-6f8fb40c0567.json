@@ -1,0 +1,98 @@
+{
+  "$schema": "https://fdl.queria.io/profiles/2/datapackage.json",
+  "name": "holidays",
+  "fdl:id": "01a2b569-99f3-745e-97b7-9e39f5d6a287",
+  "language": "ja",
+  "title": {
+    "ja": "国民の祝日・休日",
+    "en": "National holidays of Japan"
+  },
+  "description": {
+    "ja": "内閣府が公開している、1955 年からの国民の祝日・休日の日付と名称",
+    "en": "Dates and names of the national holidays of Japan since 1955, from the Cabinet Office"
+  },
+  "licenses": [
+    {
+      "id": "PDL-1.0",
+      "title": "公共データ利用規約（第1.0版）",
+      "url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0"
+    }
+  ],
+  "spatial_coverage": [
+    "JP"
+  ],
+  "temporal_coverage": {
+    "start": "1955",
+    "end": null
+  },
+  "resources": [
+    {
+      "name": "holidays",
+      "fdl:files": [
+        {
+          "path": "tables/holidays/eb34cafae05d6b825d9455081853ffa5a14a8801b6df65325a636c93f91876c6.parquet",
+          "bytes": 5579,
+          "hash": "sha256:eb34cafae05d6b825d9455081853ffa5a14a8801b6df65325a636c93f91876c6",
+          "rows": 1067
+        }
+      ],
+      "format": "parquet",
+      "mediatype": "application/vnd.apache.parquet",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "fdl:id": 1,
+            "fdl:type": "date",
+            "title": {
+              "ja": "日付",
+              "en": "Date"
+            }
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "fdl:id": 2,
+            "fdl:type": "string",
+            "title": {
+              "ja": "名称",
+              "en": "Name"
+            },
+            "description": {
+              "ja": "振替休日など、祝日法による休日は「休日」",
+              "en": "Days off that the holiday law adds, such as substitute holidays, are named 休日"
+            }
+          }
+        ]
+      },
+      "fdl:lastColumnId": 2,
+      "title": {
+        "ja": "国民の祝日・休日",
+        "en": "National holidays"
+      },
+      "fdl:profile": {
+        "path": "profiles/bfb1e1ecbe218cd9a2dc5bf87af469fac1139da44d7a97dcfcd3077f6d496594.json",
+        "bytes": 36780,
+        "hash": "sha256:bfb1e1ecbe218cd9a2dc5bf87af469fac1139da44d7a97dcfcd3077f6d496594"
+      }
+    },
+    {
+      "name": "README.md",
+      "path": "assets/6ca50008bbc62afc20a9a67e899d9642eb67b1b8f1d39151bd7be29c5d2d9891",
+      "bytes": 815,
+      "hash": "sha256:6ca50008bbc62afc20a9a67e899d9642eb67b1b8f1d39151bd7be29c5d2d9891",
+      "mediatype": "text/markdown",
+      "fdl:about": [
+        ""
+      ],
+      "fdl:role": "guide"
+    }
+  ],
+  "fdl:author": {
+    "name": "queria-io"
+  },
+  "fdl:gitHead": "81b84219b38fff14284567f37c976a0e8116974b",
+  "fdl:commit": "01a2b79f-e802-74b7-b605-6f8fb40c0567",
+  "created": "2026-12-27T13:10:39Z"
+}

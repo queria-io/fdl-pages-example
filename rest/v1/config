@@ -1,0 +1,1 @@
+{"defaults":{},"overrides":{"prefix":"01a2bbf9-0bac-7015-8456-f3c125d4ccc3"},"endpoints":["GET /v1/{prefix}/namespaces","GET /v1/{prefix}/namespaces/{namespace}","GET /v1/{prefix}/namespaces/{namespace}/tables","GET /v1/{prefix}/namespaces/{namespace}/tables/{table}"]}
