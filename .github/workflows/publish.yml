@@ -38,6 +38,7 @@ jobs:
       - name: Save the published files
         working-directory: site
         run: |
+          cp ../source/queria.txt .
           git add -A
           git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com \
             commit --amend --allow-empty -m "Published files"
